@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunar Eclipse Animation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #001f3d; /* Space background */
+        }
+
+        .space {
+            position: relative;
+            width: 300px;
+            height: 300px;
+        }
+
+        .earth {
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            background-color: #0a7d91; /* Earth color */
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .moon {
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            background-color: #e1e1e1; /* Moon color */
+            border-radius: 50%;
+            top: 50%;
+            left: 10%;
+            animation: lunarEclipse 5s infinite;
+        }
+
+        @keyframes lunarEclipse {
+            0% {
+                left: 10%;
+                opacity: 1;
+            }
+            50% {
+                left: 50%;
+                opacity: 0; /* Eclipse effect */
+            }
+            100% {
+                left: 90%;
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="space">
+        <div class="earth"></div>
+        <div class="moon"></div>
+    </div>
+</body>
+</html>

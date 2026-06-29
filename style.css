@@ -1,0 +1,1520 @@
+/*------------------- Product Detail Page Styles -------------------*/
+
+.product-detail-page {
+    color: #e0e0e0; /* Light text for dark theme */
+}
+
+.product-detail-image-container {
+    padding: 20px; /* Increased padding */
+    text-align: center;
+    display: flex; /* For better centering */
+    align-items: center; /* Vertical centering */
+    justify-content: center; /* Horizontal centering */
+    /* background-color: #222; */ /* Optional: if a slightly different bg is desired */
+    border-radius: 8px; /* Match image border-radius */
+}
+
+.product-detail-image {
+    max-width: 100%;
+    max-height: 450px; /* Max height to prevent overly tall images */
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #444; /* Slightly thicker, more defined border */
+    background-color: #1c1c1c; /* Darker background for image padding area */
+    padding: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for hover */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25); /* Initial subtle shadow */
+    object-fit: contain; /* Ensures entire image is visible within bounds */
+}
+
+.product-detail-image:hover {
+    transform: scale(1.03); /* Slight zoom on hover */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4); /* Enhanced shadow on hover */
+}
+
+.product-detail-info {
+    padding: 15px;
+}
+
+.product-detail-title {
+    font-size: 2.5em; /* Larger title */
+    font-weight: bold;
+    color: #ffffff; /* White title */
+    margin-bottom: 15px;
+}
+
+.product-ratings {
+    margin-bottom: 15px;
+    color: #f0ad4e; /* Gold color for stars */
+}
+
+.product-ratings span {
+    margin-right: 2px;
+}
+
+.product-detail-price {
+    font-size: 1.8em;
+    color: #5cb85c; /* Greenish color for price, or choose another premium color */
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.product-detail-description {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: #c0c0c0; /* Lighter gray for description */
+}
+
+.product-actions .btn {
+    margin-right: 10px;
+    margin-bottom: 10px; /* For responsiveness */
+    padding: 12px 25px; /* Larger buttons */
+    font-size: 1.1em;
+}
+
+.btn-buy-now { /* Specific style for Buy Now if needed, inherits from btn-success */
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+.btn-buy-now:hover, .btn-buy-now:focus {
+    background-color: #4cae4c;
+    border-color: #398439;
+}
+
+
+.product-more-info,
+.product-reviews-section {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #333; /* Separator line */
+}
+
+.product-more-info h3,
+.product-reviews-section h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.review {
+    border-bottom: 1px solid #2a2a2a; /* Lighter separator for reviews */
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+.review:last-child {
+    border-bottom: none;
+}
+.review strong {
+    color: #f0f0f0;
+}
+.review-rating {
+    margin-left: 10px;
+    color: #f0ad4e; /* Gold stars */
+}
+.review p {
+    margin-top: 5px;
+    color: #b0b0b0; /* Slightly darker gray for review text */
+}
+
+/* Premium Dark Header Styles */
+.premium-dark-header {
+    background-color: #1a1a1a; /* Dark background, similar to footer */
+    border-bottom: 1px solid #333333; /* Subtle border */
+}
+
+.premium-dark-header .navbar-brand {
+    color: #ffffff; /* White brand text */
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.premium-dark-header .navbar-brand:hover,
+.premium-dark-header .navbar-brand:focus {
+    color: #00bfff; /* Bright blue on hover, or your preferred accent color */
+}
+
+.premium-dark-header .navbar-nav > li > a {
+    color: #cccccc; /* Light gray for nav links */
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.premium-dark-header .navbar-nav > li > a:hover,
+.premium-dark-header .navbar-nav > li > a:focus {
+    color: #ffffff; /* White on hover/focus */
+    background-color: #2a2a2a; /* Slightly lighter dark background on hover */
+}
+
+.premium-dark-header .navbar-nav > .active > a,
+.premium-dark-header .navbar-nav > .active > a:hover,
+.premium-dark-header .navbar-nav > .active > a:focus {
+    color: #ffffff;
+    background-color: #007bff; /* Primary action color for active link */
+}
+
+.premium-dark-header .navbar-nav > .open > a,
+.premium-dark-header .navbar-nav > .open > a:hover,
+.premium-dark-header .navbar-nav > .open > a:focus {
+    color: #ffffff;
+    background-color: #2a2a2a;
+    border-color: #007bff;
+}
+
+/* Dropdown Menu Styling */
+.premium-dark-header .dropdown-menu {
+    background-color: #1f1f1f; /* Dark background for dropdown */
+    border: 1px solid #333333;
+    border-radius: 0; /* Sharp corners if preferred */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.premium-dark-header .dropdown-menu > li > a {
+    color: #cccccc; /* Light gray for dropdown links */
+    padding: 8px 15px;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.premium-dark-header .dropdown-menu > li > a:hover,
+.premium-dark-header .dropdown-menu > li > a:focus {
+    color: #ffffff;
+    background-color: #007bff; /* Primary action color on hover */
+}
+
+.premium-dark-header .dropdown-menu .divider {
+    background-color: #333333; /* Darker divider */
+}
+
+/* Mobile Toggle Button */
+.premium-dark-header .navbar-toggle {
+    border-color: #444444; /* Darker border for toggle */
+}
+
+.premium-dark-header .navbar-toggle:hover,
+.premium-dark-header .navbar-toggle:focus {
+    background-color: #333333; /* Darker background on hover/focus */
+}
+
+.premium-dark-header .navbar-toggle .icon-bar {
+    background-color: #cccccc; /* Light gray icon bars */
+}
+
+/* Ensure dropdown text is visible if glyphicon is used */
+.premium-dark-header .dropdown-menu .glyphicon {
+    margin-right: 5px;
+    color: #cccccc; /* Match link color */
+}
+
+.premium-dark-header .dropdown-menu > li > a:hover .glyphicon,
+.premium-dark-header .dropdown-menu > li > a:focus .glyphicon {
+    color: #ffffff; /* Match link hover color */
+}
+
+/* New Premium Product Card Styling for Dark Theme (for index.php and products.php) */
+.premium-product-card-dark {
+    background-color: #1f1f1f; /* Darker card background */
+    border: 1px solid #333;    /* Subtle border */
+    border-radius: 4px;        /* Slightly rounded corners for a modern feel */
+    color: #e0e0e0;            /* Light text color */
+    margin-bottom: 2rem;       /* Consistent with Bootstrap's mb-4 */
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    display: flex;             /* Enable flexbox for internal alignment */
+    flex-direction: column;    /* Stack children vertically */
+    height: 100%;              /* Work with Bootstrap's h-100 for equal height cards */
+}
+
+.premium-product-card-dark:hover {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.5); /* More pronounced shadow for dark theme */
+    transform: translateY(-5px);
+}
+
+.premium-product-card-dark .premium-product-image {
+    width: 100%;
+    height: 200px;             /* Fixed height for consistent image sizes */
+    object-fit: cover;         /* Cover the area, crop if necessary, no distortion */
+    border-top-left-radius: 3px; /* Match card's rounded corners */
+    border-top-right-radius: 3px;
+    background-color: #2a2a2a; /* Placeholder bg for images with transparency */
+}
+
+.premium-product-card-dark .card-body {
+    padding: 1rem;             /* Standard padding */
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;              /* Allow body to take up available space */
+    text-align: center;        /* Center text content as per original design */
+}
+
+.premium-product-card-dark .premium-product-title {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #ffffff;
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+}
+
+.premium-product-card-dark .card-text {
+    font-size: 0.9rem;
+    color: #cccccc;            /* Lighter gray for description */
+    margin-bottom: 1rem;
+    flex-grow: 1;              /* Allow text to take space if title/price are short */
+    line-height: 1.5;
+}
+
+.premium-product-card-dark .premium-product-price {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #5cb85c;            /* Accent color for price */
+    margin-bottom: 1rem;
+}
+
+.premium-product-card-dark .card-footer {
+    background-color: #2a2a2a; /* Slightly lighter dark for footer */
+    border-top: 1px solid #333;
+    padding: 0.75rem 1rem;
+    border-bottom-left-radius: 3px; /* Match card's rounded corners */
+    border-bottom-right-radius: 3px;
+    text-align: center; /* Ensure button is centered */
+}
+
+.premium-product-card-dark .btn-premium-action {
+    background-color: #007bff;
+    color: #ffffff;
+    border: 1px solid #007bff;
+    border-radius: 2px;
+    padding: 0.5rem 1rem;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.premium-product-card-dark .btn-premium-action:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* Dark Theme Section Titles & Subtitles */
+.dark-theme .section-title {
+    color: #ffffff; /* White color for section titles in dark theme */
+}
+
+.dark-theme .section-subtitle {
+    color: #cccccc; /* Light gray for section subtitles in dark theme */
+}
+
+/* Responsive adjustments for Product Detail Page */
+@media (max-width: 991px) { /* Medium devices (tablets) and below */
+    .product-detail-image {
+        max-height: 400px;
+    }
+}
+
+@media (max-width: 767px) { /* Small devices (landscape phones, portrait tablets) and below */
+    .product-detail-page .row > .col-md-6 { /* Target the image and info columns specifically */
+        margin-bottom: 25px;
+    }
+    .product-detail-page .row > .col-md-6:last-child {
+        margin-bottom: 0;
+    }
+    .product-detail-image-container {
+        padding: 15px;
+    }
+    .product-detail-image {
+        max-height: 320px; /* Adjust max-height for smaller screens */
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .product-detail-image:hover {
+        transform: scale(1.02);
+        box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+    }
+    .product-detail-title {
+        font-size: 2em;
+    }
+    .product-detail-price {
+        font-size: 1.5em;
+    }
+    .product-actions .btn {
+        padding: 10px 20px;
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 575px) { /* Extra small devices (portrait phones) */
+    .product-detail-image {
+        max-height: 280px;
+    }
+     .product-detail-title {
+        font-size: 1.8em;
+    }
+    .product-detail-price {
+        font-size: 1.4em;
+    }
+}
+
+/* General Body and Theme Styles */
+body.dark-theme {
+    background-color: #121212; /* Very dark grey, almost black */
+    color: #ffffff; /* Match link hover color */
+}
+
+/* Hero Banner Styles for index.php */
+#banner_image {
+    min-height: 70vh; /* Make banner take up a good portion of viewport height */
+    background-color: #1a1a1a; /* Dark fallback if image fails or for edges */
+    position: relative; /* For positioning the overlay and image */
+    display: flex; /* Use flex to center #banner_content */
+    align-items: center;
+    justify-content: center;
+    text-align: center; /* Ensure text within #banner_content is centered if not flexed directly */
+    overflow: hidden; /* Crucial: hide parts of the image that go outside during animation */
+}
+
+/* New Video Banner Styles */
+.banner-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: 0; /* Behind overlay and content */
+    transform: translateX(-50%) translateY(-50%);
+    object-fit: cover; /* Cover the area, maintain aspect ratio */
+    background-color: #1a1a1a; /* Fallback if video doesn't load */
+}
+
+#banner_image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark semi-transparent overlay */
+    z-index: 1;
+}
+
+#banner_content {
+    position: relative; /* To ensure it's above the overlay */
+    z-index: 2;
+    padding: 20px;
+    color: #ffffff; /* Ensure text is white */
+}
+
+#banner_content h1 {
+    font-size: 3.5rem; /* Larger heading */
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); /* Text shadow for depth */
+}
+
+#banner_content .lead {
+    font-size: 1.5rem; /* Larger lead paragraph */
+    font-weight: 300;
+    margin-bottom: 1.5rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+#banner_content .btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#banner_content .btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+#banner_content .btn-primary .fas {
+    margin-right: 8px;
+}
+
+#banner_content hr.my-4 {
+    border-top: 1px solid rgba(255, 255, 255, 0.5); /* Make HR more visible */
+}
+
+/* Premium Dark Footer Styles */
+.premium-dark-footer {
+    background-color: #1a1a1a; /* Very dark background, consistent with header */
+    color: #cccccc;            /* Light gray text */
+    padding-top: 40px;
+    padding-bottom: 20px;
+    font-size: 0.9rem;
+}
+
+.premium-dark-footer .footer-col h5 {
+    color: #ffffff;            /* White headings */
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.premium-dark-footer .footer-col p {
+    color: #a0a0a0;            /* Slightly darker gray for paragraph text */
+    line-height: 1.6;
+}
+
+.premium-dark-footer .footer-col ul {
+    padding-left: 0;
+}
+
+.premium-dark-footer .footer-col ul li a {
+    color: #a0a0a0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.premium-dark-footer .footer-col ul li a:hover {
+    color: #00bfff;            /* Bright accent color on hover */
+    text-decoration: none;
+}
+
+.premium-dark-footer .social-icons a {
+    color: #a0a0a0;
+    font-size: 1.5rem;         /* Larger icons */
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+.premium-dark-footer .social-icons a:last-child {
+    margin-right: 0;
+}
+
+.premium-dark-footer .social-icons a:hover {
+    color: #00bfff;            /* Bright accent color on hover */
+}
+
+.premium-dark-footer .footer-hr {
+    border-top: 1px solid #333333; /* Darker, subtle horizontal rule */
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.premium-dark-footer .copyright-text {
+    color: #888888;            /* Even lighter gray for copyright */
+    font-size: 0.85rem;
+    margin-top: 10px;
+}
+
+/* Attempt to style Google Translate Widget */
+#google_translate_element .goog-te-gadget-simple {
+    background-color: #1a1a1a !important; /* Match footer background */
+    border: 1px solid #333333 !important; /* Match footer border style */
+    border-radius: 3px !important;
+}
+
+#google_translate_element .goog-te-gadget-simple span {
+    color: #cccccc !important; /* Light text for the language display */
+}
+
+#google_translate_element .goog-te-menu-value span {
+    color: #cccccc !important; /* Text color for dropdown items */
+}
+
+/* This targets the dropdown arrow specifically */
+#google_translate_element .goog-te-gadget-icon {
+    filter: invert(80%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(150%) contrast(100%); /* Make arrow lighter */
+    /* The filter values might need tweaking to get the desired arrow color */
+}
+
+/* Products Page Hero Banner Styles */
+#products-hero-banner {
+    min-height: 50vh; /* Slightly shorter than index page banner, adjust as needed */
+    background-color: #1a1a1a; /* Dark fallback */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    color: #ffffff; /* Default text color for content inside */
+    margin-bottom: 30px; /* Replaces home-spacer margin if needed, or adjust home-spacer */
+    border-radius: 0 0 8px 8px; /* Optional: rounded bottom corners */
+}
+
+#products-hero-banner::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.55); /* Slightly darker/different overlay if desired */
+    z-index: 1;
+}
+
+#products-hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+#products-hero-content h1 {
+    font-size: 3rem; /* Adjust size as needed */
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+#products-hero-content p {
+    font-size: 1.3rem; /* Adjust size as needed */
+    font-weight: 300;
+    margin-bottom: 0;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Ensure .banner-video class (defined for index.php) works here too */
+/* .banner-video styles are already defined and should apply */
+
+#banner_image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark semi-transparent overlay */
+    z-index: 1;
+}
+
+/* More Info Section (Why Us, Testimonials, Brands) */
+.more-info-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color: #222; /* Slightly different dark shade for contrast, or use #1a1a1a */
+    color: #f8f9fa;
+}
+
+.more-info-section .section-title {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.more-info-section .section-subtitle {
+    color: #cccccc;
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+}
+
+.why-choose-us .feature-item {
+    margin-bottom: 30px;
+}
+
+.why-choose-us .feature-item i {
+    color: #00bfff; /* Accent color for icons */
+    margin-bottom: 15px;
+}
+
+.why-choose-us .feature-item h4 {
+    color: #ffffff;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.why-choose-us .feature-item p {
+    color: #a0a0a0;
+    font-size: 0.95rem;
+}
+
+.section-divider {
+    border-top: 1px solid #444444;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.customer-experiences .testimonial-card {
+    background-color: #2c2c2c; /* Darker card background */
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 5px solid #00bfff; /* Accent border */
+}
+
+.customer-experiences .testimonial-text {
+    font-style: italic;
+    color: #e0e0e0;
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+}
+
+.customer-experiences .testimonial-author {
+    color: #00bfff;
+    font-weight: bold;
+    text-align: right;
+}
+
+.customer-experiences .btn-outline-light {
+    border-color: #00bfff;
+    color: #00bfff;
+    padding: 10px 25px;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.customer-experiences .btn-outline-light:hover {
+    background-color: #00bfff;
+    color: #1a1a1a;
+    border-color: #00bfff;
+}
+
+.trusted-brands .brand-logo img {
+    max-height: 60px; /* Adjust as needed */
+    filter: grayscale(80%) brightness(150%); /* Make logos lighter and desaturated for dark theme */
+    transition: filter 0.3s ease;
+    margin-bottom: 20px; /* Space for smaller screens */
+}
+
+.trusted-brands .brand-logo img:hover {
+    filter: grayscale(0%) brightness(100%); /* Full color on hover */
+}
+
+/* Navbar Search Form Styles */
+.premium-dark-header .navbar-form {
+    border-color: #333; /* Darker border for the form itself */
+    margin-right: 0; /* Adjust if it's too close to other elements */
+}
+
+.premium-dark-header .navbar-form .form-control {
+    background-color: #3a3a3a; /* Dark input field */
+    border-color: #555; /* Slightly lighter border for input */
+    color: #f0f0f0; /* Light text color in input */
+    width: 200px; /* Adjust width as needed */
+    transition: width 0.3s ease-in-out;
+}
+
+.premium-dark-header .navbar-form .form-control::placeholder {
+    color: #aaa; /* Lighter placeholder text */
+}
+
+.premium-dark-header .navbar-form .form-control:focus {
+    background-color: #4a4a4a;
+    border-color: #00bfff; /* Accent color on focus */
+    color: #ffffff;
+    width: 250px; /* Expand on focus */
+    box-shadow: none; /* Remove default Bootstrap shadow if any */
+}
+
+.premium-dark-header .navbar-form .btn-default {
+    background-color: #00bfff; /* Accent color for button */
+    border-color: #009acd; /* Slightly darker border for button */
+    color: #ffffff; /* White icon/text on button */
+}
+
+.premium-dark-header .navbar-form .btn-default:hover,
+.premium-dark-header .navbar-form .btn-default:focus {
+    background-color: #009acd;
+    border-color: #007bff;
+    color: #ffffff;
+}
+
+/* Adjustments for navbar links if search bar pushes them */
+
+#banner_image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark semi-transparent overlay */
+    z-index: 1;
+}
+
+/* Added styles for Cart Page Premium Dark Theme */
+
+body.dark-theme #content {
+    background-color: #333333; /* Dark gray, consistent with index.php memory */
+    padding-top: 80px; /* Adjust if header is fixed and overlaps */
+    padding-bottom: 40px; /* Ample space at the bottom */
+    color: #e0e0e0; /* Light text for content */
+    min-height: calc(100vh - 120px); /* Assuming header (60px) + footer (60px) height */
+}
+
+.cart-image-display {
+    text-align: center; /* Center the image within its column */
+    margin-bottom: 20px; /* Space below the image */
+}
+
+.cart-image-display img {
+    max-width: 250px; /* Limit image size */
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* Added subtle shadow */
+    border: 1px solid #444; /* Kept a subtle border, can be removed if shadow is enough */
+}
+
+.table-cart-dark {
+    background-color: #2a2a2a; /* Dark background for the table */
+    color: #e0e0e0; /* Light text for table content */
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25); /* Softer, more premium shadow */
+    width: 100%; /* Ensure table takes full width of its container */
+    border-radius: 6px; /* Slightly more rounded corners */
+    overflow: hidden; /* To make border-radius work with th */
+}
+
+.table-cart-dark thead th {
+    background-color: #1e1e1e; /* Slightly darker and flatter for header */
+    color: #ffffff;
+    border-bottom: 1px solid #0056b3; /* Thinner, slightly darker blue accent */
+    text-align: left; /* Align text to the left for headers */
+    padding: 14px 18px; /* Adjusted padding */
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table-cart-dark tbody tr {
+    border-bottom: 1px solid #333333; /* Subtler separator for rows */
+}
+
+.table-cart-dark tbody tr:last-child {
+    border-bottom: none; /* No border for the last row */
+}
+
+.table-cart-dark tbody td {
+    padding: 12px 15px; /* Padding for table cells */
+    vertical-align: middle; /* Align content vertically */
+}
+
+.table-cart-dark tbody td:nth-child(1), /* Item Number */
+.table-cart-dark tbody td:nth-child(2) { /* Item Name */
+    text-align: left;
+}
+
+.table-cart-dark tbody td:nth-child(3) { /* Price column */
+    font-weight: bold;
+    color: #5cb85c; /* Greenish for price, consistent with product cards */
+    text-align: right;
+}
+
+.table-cart-dark tbody td:nth-child(4) { /* Actions column (Remove link/Confirm button) */
+    text-align: right;
+}
+
+.table-cart-dark .remove_item_link {
+    color: #ff6b6b; /* Brighter red color for remove link */
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 8px;
+    border-radius: 3px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.table-cart-dark .remove_item_link:hover {
+    color: #ffffff;
+    background-color: #c82333; /* Darker red for a more solid button feel on hover */
+    text-decoration: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.table-cart-dark tr:nth-last-child(1) td:nth-child(2) { /* "Total" text cell */
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #ffffff; /* White for emphasis */
+    text-align: right;
+}
+.table-cart-dark tr:nth-last-child(1) td:nth-child(3) { /* Total sum cell */
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #5cb85c; /* Price color */
+    text-align: right;
+}
+
+.cart-empty-message {
+    color: #cccccc;
+    font-size: 1.3em;
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #2a2a2a; /* Consistent with table background */
+    border: 1px solid #444444;
+    border-radius: 4px;
+    margin-top: 30px;
+    font-weight: 500;
+}
+
+/* General Premium Action Button Style */
+.btn-premium-action {
+    background-color: #007bff;
+    background-image: linear-gradient(180deg, #007bff 0%, #0056b3 100%); /* Subtle gradient */
+    color: #ffffff !important; /* Important to override bootstrap styles if <a> tag */
+    border: 1px solid #0056b3; /* Border to match gradient end */
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 5px; /* Slightly more rounded */
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, transform 0.1s ease-in-out;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.25); /* Refined shadow */
+    text-decoration: none !important;
+}
+
+.btn-premium-action:hover,
+.btn-premium-action:focus,
+.btn-premium-action:active {
+    background-color: #0056b3;
+    background-image: linear-gradient(180deg, #0062cc 0%, #004a8c 100%); /* Darker gradient on hover */
+    border-color: #004a8c;
+    color: #ffffff !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.35); /* More pronounced shadow on hover */
+    text-decoration: none !important;
+    transform: translateY(-1px); /* Slight lift on hover */
+}
+
+.btn-premium-action.btn-lg {
+    padding: 14px 28px; /* Adjusted padding for larger button */
+    font-size: 1.2rem; /* Adjusted font size */
+}
+
+/*------------------- Success Page Styles (Premium Dark) -------------------*/
+body.success-page-dark {
+    background-color: #121212; /* Very dark background */
+    color: #e0e0e0;
+}
+
+.success-page-dark #content {
+    background-color: #1e1e1e; /* Slightly lighter than body */
+    padding-top: 40px;
+    padding-bottom: 40px;
+    border-radius: 8px; /* Optional: round corners for content area */
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3); /* Optional: subtle shadow for content area */
+}
+
+.jumbotron-premium-dark-success {
+    background-color: #2a2a2a; /* Darker, distinct background for the jumbotron */
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 40px; /* Generous padding */
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+    border: 1px solid #444; /* Subtle border */
+    margin-top: 20px; /* Space from top of #content */
+    margin-bottom: 20px; /* Space from bottom of #content */
+}
+
+.jumbotron-premium-dark-success img.success-icon {
+    max-width: 100px; /* Control icon size */
+    margin-bottom: 25px;
+    border-radius: 50%; /* Make it circular if appropriate for the icon */
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.1); /* Subtle background for icon */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.jumbotron-premium-dark-success h3 {
+    font-size: 2.2em;
+    font-weight: bold;
+    color: #76d7c4; /* A positive, vibrant color like teal/green */
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+.jumbotron-premium-dark-success p {
+    font-size: 1.15em;
+    line-height: 1.7;
+    color: #d0d0d0; /* Slightly softer white for paragraph text */
+    margin-bottom: 15px;
+}
+
+.jumbotron-premium-dark-success hr {
+    border-top: 1px solid #4a4a4a; /* Darker, subtle HR */
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.jumbotron-premium-dark-success a {
+    color: #5dade2; /* A clear, friendly blue for links */
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.jumbotron-premium-dark-success a:hover,
+.jumbotron-premium-dark-success a:focus {
+    color: #85c1e9; /* Lighter blue on hover */
+    text-decoration: underline;
+}
+
+.jumbotron-premium-dark-success a.btn-shop-more {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #007bff; /* Primary button color */
+    color: #ffffff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.jumbotron-premium-dark-success a.btn-shop-more:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+    color: #ffffff;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* Premium Dark Header Enhancements */
+.premium-dark-header {
+    background-color: #1a1a1a; /* Even darker, more premium background */
+    border-bottom: 1px solid #0056b3; /* Accent border */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.premium-dark-header .navbar-brand {
+    color: #e0e0e0; /* Brighter brand text */
+    font-weight: bold;
+    font-size: 20px;
+    padding: 15px 15px;
+}
+.premium-dark-header .navbar-brand i {
+    margin-right: 8px;
+    color: #007bff; /* Brand icon color */
+}
+.premium-dark-header .navbar-brand:hover,
+.premium-dark-header .navbar-brand:focus {
+    color: #ffffff;
+}
+
+.premium-dark-header .nav > li > a {
+    color: #cccccc; /* Standard nav link color */
+    font-size: 15px;
+    padding-top: 18px; /* Adjust vertical alignment */
+    padding-bottom: 18px;
+}
+
+.premium-dark-header .nav > li > a .nav-text {
+    margin-left: 5px;
+}
+
+.premium-dark-header .nav > li > a:hover,
+.premium-dark-header .nav > li > a:focus,
+.premium-dark-header .nav > .active > a,
+.premium-dark-header .nav > .active > a:hover,
+.premium-dark-header .nav > .active > a:focus {
+    color: #ffffff; /* White on hover/active */
+    background-color: #0056b3; /* Accent color background on hover */
+}
+
+.premium-dark-header .navbar-toggle {
+    border-color: #0056b3; /* Accent color for toggle button border */
+}
+
+.premium-dark-header .navbar-toggle .icon-bar {
+    background-color: #cccccc; /* Lighter icon bars */
+}
+
+.premium-dark-header .navbar-form .form-control {
+    background-color: #2c2c2c;
+    border: 1px solid #004085;
+    color: #f0f0f0;
+}
+
+.premium-dark-header .navbar-form .form-control::placeholder {
+    color: #888;
+}
+
+.premium-dark-header .navbar-form .btn-default {
+    background-color: #0056b3;
+    border-color: #004085;
+    color: #ffffff;
+}
+.premium-dark-header .navbar-form .btn-default:hover {
+    background-color: #004085;
+}
+
+.premium-dark-header .dropdown-menu {
+    background-color: #1a1a1a;
+    border: 1px solid #0056b3;
+}
+
+.premium-dark-header .dropdown-menu > li > a {
+    color: #cccccc;
+}
+
+.premium-dark-header .dropdown-menu > li > a:hover,
+.premium-dark-header .dropdown-menu > li > a:focus {
+    color: #ffffff;
+    background-color: #0056b3;
+}
+
+.premium-dark-header .dropdown-menu .divider {
+    background-color: #0056b3;
+}
+
+/* Cart Item Count Badge */
+.cart-item-count-badge {
+    background-color: #d9534f; /* A contrasting red for visibility */
+    color: white;
+    padding: 3px 7px;
+    font-size: 0.8em;
+    border-radius: 10px; /* Make it a rounded badge */
+    margin-left: 5px;
+    font-weight: bold;
+    vertical-align: super; /* Aligns badge slightly above text */
+    line-height: 1;
+}
+/* --- Navbar Search Form Layout & Style Fix (Revised) --- */
+
+/* Style the LI container of the form for better flow */
+.premium-dark-header .navbar-nav > li.navbar-form-container {
+    padding-top: 0;    /* Remove default LI top padding if any */
+    padding-bottom: 0; /* Remove default LI bottom padding if any */
+    padding-left: 5px; /* Small space after "Products" link */
+    padding-right: 5px;/* Small space before next element if any */
+    vertical-align: middle; /* Align the LI itself if it helps */
+}
+
+/* Style the form itself within the LI */
+.premium-dark-header li.navbar-form-container .navbar-form {
+    margin-top: 8px;    /* Standard Bootstrap vertical margin for navbar forms */
+    margin-bottom: 8px;
+    margin-left: 0;     /* No horizontal margin on the form itself */
+    margin-right: 0;
+    padding: 0;         /* No padding on the form itself */
+    border: none;
+    box-shadow: none;
+    width: auto;        /* Form takes width of its content */
+    display: inline-block; /* Allows it to sit nicely within the LI flow */
+    vertical-align: middle; /* Align form with other nav items */
+}
+
+/* Style the form group within the form */
+.premium-dark-header li.navbar-form-container .navbar-form .form-group {
+    display: inline-block; /* Keep input and button on the same line */
+    margin-bottom: 0;      /* Remove default bottom margin */
+    vertical-align: middle;
+}
+
+/* Style the search input field for dark theme and compactness */
+.premium-dark-header li.navbar-form-container .navbar-form .form-control {
+    display: inline-block;
+    width: auto;        /* Input width based on content or placeholder initially */
+    min-width: 150px;   /* Minimum width to ensure usability */
+    max-width: 150px;   /* CRITICAL: Maximum width. If still misaligned when logged in, try reducing this (e.g., to 180px or 160px). */
+    height: 34px;       /* Standard Bootstrap input height */
+    padding: 6px 12px;  /* Standard Bootstrap input padding */
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #e0e0e0;     /* Light text for dark input */
+    background-color: #2c2c2c; /* Dark background for input */
+    border: 1px solid #444;    /* Dark border */
+    border-radius: 4px 0 0 4px; /* Rounded on left, flat on right to meet button */
+    box-shadow: inset 0 1px 1px rgba(0,0,0,.075);
+    transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+}
+
+.premium-dark-header li.navbar-form-container .navbar-form .form-control:focus {
+    border-color: #007bff; /* Accent color on focus */
+    box-shadow: inset 0 1px 1px rgba(0,0,0,.075), 0 0 8px rgba(0, 123, 255, 0.6);
+    z-index: 2; /* Ensure focus outline is on top if overlapping with button */
+}
+
+/* Style the search button */
+.premium-dark-header li.navbar-form-container .navbar-form .btn {
+    height: 34px;      /* Match input height */
+    padding: 6px 12px;
+    margin-left: -1px; /* Overlap border with input for a connected look */
+    vertical-align: middle;
+    background-color: #007bff; /* Blue button like in screenshot */
+    color: #ffffff;
+    border: 1px solid #007bff;
+    border-radius: 0 4px 4px 0; /* Rounded on right, flat on left */
+}
+
+.premium-dark-header li.navbar-form-container .navbar-form .btn:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* Ensure the container for navbar items has appropriate styling */
+.premium-dark-header .navbar-collapse {
+    padding-left: 0; /* Remove if it causes issues, Bootstrap default is 15px */
+    padding-right: 0;/* Remove if it causes issues, Bootstrap default is 15px */
+}
+.navbar-form-container .navbar-form {
+    margin-top: 0;
+    margin-bottom: 0;
+    display: flex; /* For aligning input and button */
+    align-items: center;
+}
+
+.navbar-form-container .form-group {
+    margin-right: 5px; /* Space between input and button */
+}
+
+/* Ensure footer is at the bottom */
+/* Product Page Section Titles */
+.section-title-products {
+    font-size: 2.8em; /* Larger font size */
+    font-weight: 700; /* Bolder text */
+    color: #e9ecef; /* Light color for dark theme */
+    text-transform: uppercase;
+    letter-spacing: 1.5px; /* Slight letter spacing */
+    margin-top: 40px; /* Space above the title */
+    margin-bottom: 25px; /* Space below the title */
+    padding-bottom: 10px; /* Space for the border */
+    border-bottom: 2px solid #007bff; /* Accent color border */
+    display: inline-block; /* Allows border to be only as wide as text */
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .section-title-products {
+        font-size: 2.2em;
+        letter-spacing: 1px;
+    }
+}
+
+@media (max-width: 576px) {
+    .section-title-products {
+        font-size: 1.8em;
+    }
+}
+
+/* --------------- Settings Page Styles --------------- */
+.settings-page-body {
+    background-color: #121212; /* Very dark background for the page */
+    color: #e0e0e0; /* Light text color for the page */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensure it takes at least full viewport height */
+}
+
+.settings-content-pusher {
+    flex-grow: 1; /* Allows this div to grow and push footer down */
+    display: flex; /* Make it a flex container to center its child */
+    flex-direction: column; /* Stack children vertically */
+    justify-content: center; /* Center children vertically */
+}
+
+.premium-settings-container {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.premium-settings-card-dark {
+    background-color: #1e1e1e; /* Dark card background */
+    border: 1px solid #333;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    color: #e0e0e0;
+}
+
+.premium-settings-card-dark .card-header {
+    background-color: #2a2a2a; /* Slightly lighter dark for header */
+    border-bottom: 1px solid #333;
+    color: #ffffff;
+    font-weight: bold;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.premium-settings-card-dark .card-header h4 {
+    font-size: 1.25rem;
+}
+
+.premium-settings-card-dark .card-body {
+    padding: 25px;
+}
+
+.premium-settings-card-dark .form-group label {
+    color: #c0c0c0; /* Light gray for labels */
+    font-weight: 500;
+    margin-bottom: .5rem;
+}
+
+.premium-form-control-dark {
+    background-color: #2c2c2c; /* Dark input background */
+    color: #e0e0e0; /* Light text in input */
+    border: 1px solid #444;
+    border-radius: 5px;
+}
+
+.premium-form-control-dark::placeholder {
+    color: #777;
+}
+
+.premium-form-control-dark:focus {
+    background-color: #333;
+    color: #ffffff;
+    border-color: #007bff; /* Accent color for focus */
+    box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25);
+}
+
+/* Ensure .btn-premium-action fits well */
+.premium-settings-card-dark .btn-premium-action {
+    padding: 10px 20px;
+    font-size: 1rem;
+}
+
+.premium-alert-dark {
+    background-color: #2a2a2a; /* Dark background for alerts */
+    border: 1px solid #444;
+    color: #e0e0e0;
+    border-radius: 5px;
+}
+
+.premium-alert-dark.alert-danger {
+    background-color: #4a2a2a; /* Dark red background */
+    border-color: #803030;
+    color: #f8d7da;
+}
+
+.premium-alert-dark.alert-success {
+    background-color: #2a4a2a; /* Dark green background */
+    border-color: #308030;
+    color: #d4edda;
+}
+
+/* Adjust footer for dark theme if not already globally handled */
+/* Assuming footer might need specific dark theme adjustments */
+/* If your footer is included via PHP and has its own classes, target those.
+.premium-dark-theme-page footer {
+    background-color: #1a1a1a;
+    color: #aaaaaa;
+    border-top: 1px solid #333;
+}
+.premium-dark-theme-page footer p {
+    margin: 15px 0;
+}
+*/
+
+/* --- Premium Dark Theme for Track Order Page --- */
+.track-order-page-body {
+    background-color: #121212; /* Or your standard black background */
+    color: #e0e0e0; /* Light gray text for readability */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.premium-track-order-container .page-title {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    font-weight: bold;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.premium-order-details-card {
+    background-color: #1e1e1e; /* Dark card background */
+    border: 1px solid #333333;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    margin-bottom: 30px;
+    color: #dcdcdc;
+}
+
+.premium-order-details-header {
+    background-color: #2a2a2a; /* Slightly lighter header */
+    color: #ffffff;
+    padding: 15px 20px;
+    border-bottom: 1px solid #333333;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.premium-order-details-body {
+    padding: 20px;
+    line-height: 1.8;
+}
+
+.premium-order-details-body p {
+    margin-bottom: 12px;
+    font-size: 1.1em;
+}
+
+.premium-order-details-body strong {
+    color: #ffffff; /* Brighter color for strong tags */
+    margin-right: 8px;
+}
+
+.premium-order-details-body hr {
+    border-top: 1px solid #444444;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.premium-order-details-body h4 {
+    color: #00aeff; /* Accent color for subheadings */
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+    font-weight: bold;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.premium-status-label-dark {
+    background-color: #007bff; /* Primary blue for status */
+    color: #ffffff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    box-shadow: 0 2px 5px rgba(0, 123, 255, 0.3);
+}
+
+/* Re-using or adapting .btn-premium-action if it exists and fits */
+/* If .btn-premium-action is not suitable, define a new one or adapt .btn-default */
+.track-order-page-body .btn-default {
+    background-color: #333;
+    color: #fff;
+    border-color: #555;
+    padding: 10px 20px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.track-order-page-body .btn-default:hover {
+    background-color: #007bff;
+    border-color: #0056b3;
+    color: #ffffff;
+}
+
+.premium-alert-warning-dark {
+    background-color: #4d3100; /* Darker orange/yellow for warning */
+    border: 1px solid #805200;
+    color: #ffcc80;
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.premium-alert-warning-dark strong {
+    color: #ffe0b3;
+}
+
+.track-order-page-body .footer {
+    background-color: #0a0a0a; /* Even darker for footer if needed */
+    color: #a0a0a0;
+    border-top: 1px solid #222;
+}
+
+/* --- General Premium Dark Theme Body --- */
+.premium-dark-theme-body {
+    background-color: #000000; /* Pure black background */
+    color: #e0e0e0; /* Light gray text for readability */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Consistent font */
+}
+
+/* Style for main content wrapper on dark theme pages if needed */
+.premium-dark-theme-body .content-wrap-dark {
+    background-color: #1e1e1e; /* Slightly lighter than body for content area */
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px; /* Add some space from header */
+    margin-bottom: 20px; /* Add some space before footer */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Ensure links are visible */
+.premium-dark-theme-body a {
+    color: #6cb2eb; /* Light blue for links, good contrast */
+}
+
+.premium-dark-theme-body a:hover {
+    color: #8ec9f2; /* Lighter blue on hover */
+}
+
+.premium-dark-theme-body .footer {
+    background-color: #0a0a0a; 
+    color: #a0a0a0;
+    border-top: 1px solid #222;
+}
+
+.premium-form-label-dark {
+    color: #c0c0c0; /* Lighter grey for labels */
+    font-weight: 500;
+}
+.premium-form-label-dark .fas {
+    margin-right: 8px;
+    color: #6c757d; /* Muted icon color */
+}
+
+.premium-form-control-dark {
+    background-color: #1e1e3f; /* Dark input background */
+    color: #e0e0e0; /* Light text in input */
+    border: 1px solid #40407a;
+    border-radius: 5px;
+}
+.premium-form-control-dark::placeholder {
+    color: #888; /* Grey placeholder text */
+}
+.premium-form-control-dark:focus {
+    background-color: #23234d;
+    color: #ffffff;
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.premium-btn-primary-dark {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+}
+.premium-btn-primary-dark:hover {
+    background-color: #0056b3;
+    border-color: #004085;
+    color: #ffffff;
+}
+.premium-btn-primary-dark .fas {
+    margin-right: 8px;
+}
+
+.premium-form-text-dark a, .premium-form-link-dark {
+    color: #4dabf7; /* Light blue link */
+    text-decoration: none;
+}
+.premium-form-text-dark a:hover, .premium-form-link-dark:hover {
+    color: #1e90ff; /* Brighter blue on hover */
+    text-decoration: underline;
+}
+
+.premium-form-error-dark {
+    color: #ff6b6b !important; /* Bright red for errors */
+}
+
+.premium-alert-danger-dark {
+    background-color: #5c2121; /* Dark red background for error alerts */
+    color: #f8d7da; /* Light pink text for error alerts */
+    border-color: #721c24; /* Darker red border */
+}
+.premium-alert-danger-dark .close {
+    color: #f8d7da;
+}
+
+.premium-alert-success-dark {
+    background-color: #1e4b34; /* Dark green background for success alerts */
+    color: #d4edda; /* Light green text for success alerts */
+    border-color: #155724; /* Darker green border */
+}
+.premium-alert-success-dark .close {
+    color: #d4edda;
+}
+
+/* Responsive adjustments for auth form elements if needed directly */
+/* @media (max-width: 576px) { */
+    /* Example: Adjust button padding/font on small screens if needed for forms not in cards */
+    /* .premium-btn-primary-dark { */
+        /* padding: 8px 12px; */ /* Already present, can be adjusted if needed */
+        /* font-size: 0.9rem; */ /* Already present */
+    /* } */
+/* } */
